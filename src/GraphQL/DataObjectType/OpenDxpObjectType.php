@@ -195,7 +195,6 @@ class OpenDxpObjectType extends ObjectType
             }
         }
 
-        unset($this->fields);
         ksort($fields);
         $this->config['fields'] = $fields;
     }
