@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.3
+- [BUGFIX] GraphQL types load again with `webonyx/graphql-php` 15.52.1, which made the private members of its types protected
+
 ## 1.1.2
 - [BUGFIX] A GraphQL mutation that changes the tags of an element dispatches the tag events. OpenDXP dispatches them from 1.6 on
 

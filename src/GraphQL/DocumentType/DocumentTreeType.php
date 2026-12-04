@@ -28,7 +28,7 @@ class DocumentTreeType extends UnionType
 {
     use ServiceTrait;
 
-    private $types;
+    protected array $types = [];
 
     private $customTypes = [];
 

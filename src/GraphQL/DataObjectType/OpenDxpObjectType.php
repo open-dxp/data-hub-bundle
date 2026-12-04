@@ -43,7 +43,7 @@ class OpenDxpObjectType extends ObjectType
 
     protected static $skipOperators;
 
-    protected $fields;
+    protected array $fields;
 
     /**
      * @param string $classId
@@ -195,7 +195,7 @@ class OpenDxpObjectType extends ObjectType
             }
         }
 
-        $this->fields = null;
+        unset($this->fields);
         ksort($fields);
         $this->config['fields'] = $fields;
     }
@@ -333,7 +333,7 @@ class OpenDxpObjectType extends ObjectType
      */
     public function getFields(): array
     {
-        if (null === $this->fields) {
+        if (!isset($this->fields)) {
             $fields = $this->config['fields'] ?? [];
             $this->fields = FieldDefinition::defineFieldMap($this, $fields);
         }
