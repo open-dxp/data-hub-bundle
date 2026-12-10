@@ -15,6 +15,7 @@
 
 namespace OpenDxp\Bundle\DataHubBundle\GraphQL\PropertyType;
 
+use Closure;
 use GraphQL\Type\Definition\Type;
 use OpenDxp\Model\Property;
 
@@ -24,7 +25,7 @@ use OpenDxp\Model\Property;
 final class PropertyInheritanceFields
 {
     /**
-     * @return array<string, array{type: Type, resolve: \Closure(mixed): ?bool}>
+     * @return array<string, array{type: Type, resolve: Closure(mixed): ?bool}>
      */
     public static function getFields(): array
     {
