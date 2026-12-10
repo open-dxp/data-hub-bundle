@@ -1,5 +1,8 @@
 # Changelog
 
+## [Unreleased]
+- [ENHANCEMENT] Expose the `inheritable` and `inherited` flags on GraphQL property types [#40](https://github.com/open-dxp/data-hub-bundle/pull/40)
+
 ## 1.1.3
 - [BUGFIX] GraphQL types load again with `webonyx/graphql-php` 15.52.1, which made the private members of its types protected
 
