@@ -44,14 +44,7 @@ class DataObjectType extends ObjectType
                         }
                     },
                 ],
-                'inheritable' => [
-                    'type' => Type::boolean(),
-                    'resolve' => static fn ($value): ?bool => $value instanceof Property ? $value->getInheritable() : null,
-                ],
-                'inherited' => [
-                    'type' => Type::boolean(),
-                    'resolve' => static fn ($value): ?bool => $value instanceof Property ? $value->getInherited() : null,
-                ],
+                ...PropertyInheritanceFields::getFields(),
                 'type' => [
                     'type' => Type::string(),
                     'resolve' => static function ($value = null, $args = [], $context = [], ?ResolveInfo $resolveInfo = null) {
