@@ -42,6 +42,7 @@ class TextareaType extends ObjectType
                         }
                     },
                 ],
+                ...PropertyInheritanceFields::getFields(),
                 'type' => [
                     'type' => Type::string(),
                     'resolve' => static function ($value = null, $args = [], $context = [], ?ResolveInfo $resolveInfo = null) {
